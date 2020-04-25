@@ -61,3 +61,40 @@ Then run the following command as root:
     --repository-base-directory="${BASE_DIR}" \
     system-example
 ```
+This command will take a while: It will do a Cleanroom installation of Arch Linux according to the system-example definition file.
+
+Feel free to throw in up to four '--verbose' if you want to see lots of text scroll by.
+
+Leave out '--clear-storage' to keep successfully created systems between clrm runs. This can greatly speed up debugging of system definitions.
+
+Once this command is complete, you should have a system image in the borg repository you have set up earlier.
+
+Test with:
+
+`borg list borg_repository`
+
+There should be one entry starting with 'system-example-' and a recent timestamp.
+
+### Test the Image
+Extract the image from borg and start it in qemu.
+
+Either fix permissions on the borg repository to allow access for your normal user or make sure that root can start UI applications for this to work:
+
+```
+export BORG_PASSPHRASE=foobar
+"${CLRM_BASE}/firestarter" \
+    --repository="${BASE_DIR}/borg_repository \
+    system-example qemu_boot
+```
+This may take a few minutes to run, but, if everything has gone well, it should finish with qemu booting the system-example image! Log in as root user using password root1234
+
+Congratulations! You've built and deployed your first Cleanroom image!
+
+### Where to go From Here
+Write your own system definition files based on those found here:-)
+
+`"${CLRM_BASE}/clrm --list-commands`
+
+should list all the pre-defined commands at your disposal.
+
+Firestarter has several export options for the images stored in borg. There will be more details on the deployment page.
