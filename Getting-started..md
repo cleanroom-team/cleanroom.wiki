@@ -97,4 +97,4 @@ Write your own system definition files based on those found here:-)
 
 should list all the pre-defined commands at your disposal.
 
-Firestarter has several export options for the images stored in borg. There will be more details on the deployment page.
+Firestarter has several export options for the images stored in borg. There will be more details on the [deployment page](../Deployment).
