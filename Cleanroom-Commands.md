@@ -17,13 +17,13 @@ _Please Note: This page is a work in progress_
 **_restore <STATIC>** [pretty=<PRETTY>]
           Set the hostname of the system.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/_restore.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_restore.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_restore.py)
 
 
 **_setup**
           Implicitly run before any other command of a system is run.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/_setup.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_setup.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_setup.py)
 
 
 **_store**
