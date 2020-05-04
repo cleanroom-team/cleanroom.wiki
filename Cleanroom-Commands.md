@@ -379,115 +379,115 @@ _Please Note: This page is a work in progress_
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_locales.py
 
 
-set_machine_id <ID>
+**set_machine_id** <ID>
           Set the machine id of the system.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_machine_id.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_machine_id.py
 
 
-set_root_device <DEVICE>
+**set_root_device** <DEVICE>
           Set the device of the root partition.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_root_device.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_root_device.py
 
 
-set_timezone <TIMEZONE>
+**set_timezone** <TIMEZONE>
           Set up the timezone for a system.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_timezone.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_timezone.py
 
 
-sign_efi_binary <FILE> [key=<KEY>] [cert=<CERT>] [outside=False] [keep_unsigned=False]
+**sign_efi_binary** <FILE> [key=<KEY>] [cert=<CERT>] [outside=False] [keep_unsigned=False]
           Sign <FILE> using <KEY> and <CERT>.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sign_efi_binary.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sign_efi_binary.py
 
 
-ssh_allow_login <USER> <PUBLIC_KEYFILE> options=<OPTIONS>
+**ssh_allow_login** <USER> <PUBLIC_KEYFILE> options=<OPTIONS>
           Authorize <PUBLIC_KEYFILE> to log in as <USER>.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ssh_allow_login.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ssh_allow_login.py
 
 
-ssh_install_private_key <USER> <KEYFILE>
+**ssh_install_private_key** <USER> <KEYFILE>
           Install <KEYFILE> as private key for <USER>.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ssh_install_private_key.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ssh_install_private_key.py
 
 
-sshd_install_knownhosts
+**sshd_install_knownhosts**
           Install system wide knownhosts file.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sshd_install_knownhosts.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sshd_install_knownhosts.py
 
 
-sshd_set_hostkeys <HOSTKEY_DIR>)
+**sshd_set_hostkeys** <HOSTKEY_DIR>)
           Install all the ssh_host_*_key files found in <HOSTKEY_DIR> for SSHD.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sshd_set_hostkeys.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sshd_set_hostkeys.py
 
 
-strip_development_files
+**strip_development_files**
           Strip away development files.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_development_files.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_development_files.py
 
 
-strip_documentation
+**strip_documentation**
           Strip away documentation files.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_documentation.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_documentation.py
 
 
-strip_license_files
+**strip_license_files**
           Strip away license files.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_license_files.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_license_files.py
 
 
-symlink <SOURCE> <TARGET> [work_directory=BASE]
+**symlink** <SOURCE> <TARGET> [work_directory=BASE]
           Create a symlink.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/symlink.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/symlink.py
 
 
-systemd_cleanup
+**systemd_cleanup**
           Make sure /etc/systemd/system is empty by moving files and links to the appropriate /usr directory.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_cleanup.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_cleanup.py
 
 
-systemd_enable <UNIT> [<MORE_UNITS>] [user=False]
+**systemd_enable** <UNIT> [<MORE_UNITS>] [user=False]
           Enable systemd units.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_enable.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_enable.py
 
 
-systemd_harden_unit <UNIT> [<UNITS>] [CapabilityBoundingSet="IGNORE"][NoNewPrivileges=True] [PrivateDevices=True] [PrivateTmp=True] [PrivateUsers=True] [ProtectControlGroups=True] [ProtectHome="true"] [ProtectKernelModules=True] [ProtectKernelTunables=True] [ProtectKernelLogs=True] [ProtectSystem="full"] [RemoveIPC=True] [RestrictAddressFamilies="AF_UNIX AF_INET AF_INET6"] [RestrictRealtime=True] [SystemCallArchitecture="native"] [SystemCallFilter="@system-service"]
+**systemd_harden_unit** <UNIT> [<UNITS>] [CapabilityBoundingSet="IGNORE"][NoNewPrivileges=True] [PrivateDevices=True] [PrivateTmp=True] [PrivateUsers=True] [ProtectControlGroups=True] [ProtectHome="true"] [ProtectKernelModules=True] [ProtectKernelTunables=True] [ProtectKernelLogs=True] [ProtectSystem="full"] [RemoveIPC=True] [RestrictAddressFamilies="AF_UNIX AF_INET AF_INET6"] [RestrictRealtime=True] [SystemCallArchitecture="native"] [SystemCallFilter="@system-service"]
           Apply hardening override to a systemd unit.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_harden_unit.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_harden_unit.py
 
 
-systemd_set_default <TARGET>
+**systemd_set_default** <TARGET>
           Set the systemd target to boot into.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_set_default.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/systemd_set_default.py
 
 
-tar <SOURCE> <TARGET> [to_outside=False] [compress=False] [work_directory=<DIR>]
+**tar** <SOURCE> <TARGET> [to_outside=False] [compress=False] [work_directory=<DIR>]
           Create a tarball.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/tar.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/tar.py
 
 
-useradd <NAME> [comment=<COMMENT>] [home=<HOMEDIR>] [gid=<GID>] [uid=<UID>] [groups=<GROUP1>,<GROUP2>] [lock=False] [password=<CRYPTED_PASSWORD>] [shell=<PATH>] [expire=<EXPIRE_DATE>]
+**useradd** <NAME> [comment=<COMMENT>] [home=<HOMEDIR>] [gid=<GID>] [uid=<UID>] [groups=<GROUP1>,<GROUP2>] [lock=False] [password=<CRYPTED_PASSWORD>] [shell=<PATH>] [expire=<EXPIRE_DATE>]
           Modify an existing user.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/useradd.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/useradd.py
 
 
-usermod <NAME> [comment=<COMMENT>] [home=<HOMEDIR>] [gid=<GID>] [uid=<UID>] [rename=<NEW_NAME>] [groups=<GROUP1>,<GROUP2>] [lock=False] [password=<CRYPTED_PASSWORD>] [shell=<PATH>] [expire=<EXPIRE_DATE>], [append=False]
+**usermod** <NAME> [comment=<COMMENT>] [home=<HOMEDIR>] [gid=<GID>] [uid=<UID>] [rename=<NEW_NAME>] [groups=<GROUP1>,<GROUP2>] [lock=False] [password=<CRYPTED_PASSWORD>] [shell=<PATH>] [expire=<EXPIRE_DATE>], [append=False]
           Modify an existing user.
 
- Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/usermod.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/usermod.py
