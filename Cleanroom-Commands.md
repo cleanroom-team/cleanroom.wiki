@@ -11,7 +11,7 @@ _Please Note: This page is a work in progress_
 **_pacman_write_package_data**
           Write pacman package data into the filesystem.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/_pacman_write_package_data.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_pacman_write_package_data.py](&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;)
 
 
 **_restore <STATIC>** [pretty=<PRETTY>]
