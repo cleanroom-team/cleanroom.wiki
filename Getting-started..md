@@ -18,6 +18,7 @@ You will also need make sure you have the following packages installed:
 * qemu
 * devtools
 * ovmf
+* binutils
 
 ### Work Directory Setup
 Create a new folder 'work' in your base folder.
