@@ -29,19 +29,19 @@ _Please Note: This page is a work in progress_
 **_store**
           Store a system.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/_store.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_store.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_store.py)
 
 
 **_strip_documentation_hook**
           Strip away documentation files (hook).
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/_strip_documentation_hook.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_strip_documentation_hook.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_strip_documentation_hook.py)
 
 
 **_teardown**
           Implicitly run after any other command of a system is run.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/_teardown.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_teardown.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_teardown.py)
 
 
 **_test**
@@ -49,19 +49,19 @@ _Please Note: This page is a work in progress_
           
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Note: Will run all executable files in the "test" subdirectory of the systems directory and will pass the system name as first argument._
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/_test.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_test.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/_test.py)
 
 
 **add_hook** <HOOK_NAME> <COMMAND> <ARGS>* [message=<MESSAGE>] [<KWARGS>]
           Add a hook running command with arguments.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/add_hook.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/add_hook.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/add_hook.py)
 
 
 **append** <FILENAME> <CONTENTS>
           Append contents to file.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/append.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/append.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/append.py)
 
 
 **based_on** <SYSTEM_NAME>)
@@ -69,73 +69,73 @@ _Please Note: This page is a work in progress_
           
           Note: This command needs to be the first in the system definition file!
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/based_on.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/based_on.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/based_on.py)
 
 
 **chmod** <MODE> <FILE>+
           Chmod a file or files.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/chmod.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/chmod.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/chmod.py)
 
 
 **chown** <FILE>+ [user=<USER>] [group=<GROUP>] [recursive=False]
           Chmod a file or files.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/chown.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/chown.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/chown.py)
 
 
 **copy** <SOURCE>+ <DEST> [ignore_missing=False] [from_outside=True] [to_outside=True] [recursive=False] [force=False]
           Copy a file within the system.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/copy.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/copy.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/copy.py)
 
 
 **create** <FILENAME> <CONTENTS> [force=True] [mode=0o644] [user=UID/name] [group=GID/name]
           Create a file with contents.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/create.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create.py)
 
 
 **create_efi_kernel** <EFI_KERNEL> kernel=<KERNEL> initrd_directory=<INITRD_PARTS_DIRECTORY> commandline=<KERNEL_COMMANDLINE>
           Create a efi kernel with built-in initrd.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_efi_kernel.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_efi_kernel.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_efi_kernel.py)
 
 
 **create_initrd** <INITRD_FILE>
           Create an initrd.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_initrd.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_initrd.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_initrd.py)
 
 
 **create_os_release**
           Create os release file.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_os_release.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_os_release.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/create_os_release.py)
 
 
 **crypto_uuid** <UUID> <NAME>
           Set the UUID of the crypto partition and the NAME to bind to it.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/crypto_uuid.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/crypto_uuid.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/crypto_uuid.py)
 
 
 **debootstrap** suite=<SUITE> mirror=<MIRROR> [variant=<VARIANT>] [include=<INCLUDE>] [exclude=<EXCLUDE>]
           Run debootstrap to install a <SUITE> in <VARIANT>from <MIRROR>. Include <INCLUDE> and exclude <EXCLUDE> packages.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/debootstrap.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/debootstrap.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/debootstrap.py)
 
 
 **ensure_hwdb**
           Make sure hwdb is installed.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_hwdb.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_hwdb.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_hwdb.py)
 
 
 **ensure_ldconfig**
           Ensure that ldconfig is run.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_ldconfig.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_ldconfig.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_ldconfig.py)
 
 
 **ensure_no_kernel_install**
