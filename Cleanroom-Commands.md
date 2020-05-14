@@ -195,19 +195,19 @@ _Please Note: This page is a work in progress_
 **k8s_node** cluster_name=<STRING> cluster_id=<INT> node_id=<INT> [outside_match=<MACAddress=52:54:00:12:<cid>:<nid>>] [cluster_match=<MACAddress=52:54:00:13:<cid>:<nid>>] [gateway=<10.0.2.2>] [dns=<10.0.2.3>] [ntp=<10.42.0.1>]
           Set up cluster node network.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/k8s_node.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/k8s_node.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/k8s_node.py)
 
 
 **mkdir** <DIRNAME>+ [user=uid] [group=gid] [mode=0o755] [force=False]
           Create a new directory.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/mkdir.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/mkdir.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/mkdir.py)
 
 
 **move** <SOURCE> [<SOURCE>] <DEST>  [ignore_missing_sources=False] [from_outside=False] [to_outside=False] [force=False]
           Move file or directory.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/move.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/move.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/move.py)
 
 
 **net_firewall_configure**
