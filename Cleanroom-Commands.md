@@ -141,55 +141,55 @@ _Please Note: This page is a work in progress_
 **ensure_no_kernel_install**
           Set up system for a read-only /usr partition.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_kernel_install.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_kernel_install.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_kernel_install.py)
 
 
 **ensure_no_sysusers**
           Set up system for a read-only /usr partition.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_sysusers.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_sysusers.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_sysusers.py)
 
 
 **ensure_no_unused_shell_files**
           Clean out files for shells that are not installed.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_unused_shell_files.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_unused_shell_files.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_unused_shell_files.py)
 
 
 **ensure_no_update_service**
           Set up system for a read-only /usr partition.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_update_service.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_update_service.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ensure_no_update_service.py)
 
 
 **export** REPOSITORY [efi_key=<KEY>] [efi_cert=<CERT>] [efi_size=0M] [swap_size=0M] [extra_partitions=p1,p2,...] [image_format=(raw|qcow2)] [repository_compression=zstd] [repository_compression_level=5] [skip_validation=False] [usr_only=True]
           Export a filesystem image.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/export.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/export.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/export.py)
 
 
 **firejail_apps** <APP>+
           Firejail applications.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/firejail_apps.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/firejail_apps.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/firejail_apps.py)
 
 
 **groupadd** <NAME> [force=False] [system=False] [gid=<GID>]
           Add a group.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/groupadd.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/groupadd.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/groupadd.py)
 
 
 **groupmod** <NAME> [gid=<GID>] [rename=<NEW_NAME>] [password=<CRYPTED_PASSWORD>] [root_directory=<CHROOT>]
           Modify an existing user.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/groupmod.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/groupmod.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/groupmod.py)
 
 
 **install_certificate** <CA_CERT>+
           Install CA certificates.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/install_certificate.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/install_certificate.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/install_certificate.py)
 
 
 **k8s_node** cluster_name=<STRING> cluster_id=<INT> node_id=<INT> [outside_match=<MACAddress=52:54:00:12:<cid>:<nid>>] [cluster_match=<MACAddress=52:54:00:13:<cid>:<nid>>] [gateway=<10.0.2.2>] [dns=<10.0.2.3>] [ntp=<10.42.0.1>]
