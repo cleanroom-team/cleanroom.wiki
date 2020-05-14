@@ -316,7 +316,7 @@ _Please Note: This page is a work in progress_
 **pkg_systemd_homed** <PRIVATE_KEY_DATA> <PUBLIC_KEY_DATA>
           Setup systemd-homed.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_systemd_homed.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_systemd_homed.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_systemd_homed.py)
 
 
 **pkg_tmux**
