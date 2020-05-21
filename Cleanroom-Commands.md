@@ -213,38 +213,38 @@ _Please Note: This page is a work in progress_
 **net_firewall_configure**
           Set up basic firewall.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_configure.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_configure.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_configure.py)
 
 
 **net_firewall_enable**
           Enable previously configured firewall.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_enable.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_enable.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_enable.py)
 
 
 **net_firewall_open_port** <PORT> [protocol=(tcp|udp)] [comment=<TEXT>]
           Open a port in the firewall.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_open_port.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_open_port.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/net_firewall_open_port.py)
 
 
 **normalize_kernel_install**
           Handle different kernel flavors in Arch.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/normalize_kernel_install.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/normalize_kernel_install.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/normalize_kernel_install.py)
 
 
 **pacman** <PACKAGES> [remove=False] [overwrite=GLOB] [assume_installed=PKG]
           Run pacman to install <PACKAGES>.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pacman.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pacman.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pacman.py)
 
 
 **pacstrap** <PACKAGES> config=<config>
           Run pacstrap to install <PACKAGES>.
           Hooks: Will runs _setup hooks after pacstrapping.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pacstrap.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pacstrap.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pacstrap.py)
 
 
 **pkg_amd_cpu**
