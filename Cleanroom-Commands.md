@@ -250,67 +250,67 @@ _Please Note: This page is a work in progress_
 **pkg_amd_cpu**
           Install everything for amd CPU.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_amd_cpu.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_amd_cpu.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_amd_cpu.py)
 
 
 **pkg_avahi**
           Setup MDNS using avahi.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_avahi.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_avahi.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_avahi.py)
 
 
 **pkg_gnome**
           Install the Gnome desktop environment
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_desktop.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_desktop.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_desktop.py)
 
 
 **pkg_fonts**
           Set up some extra fonts.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_fonts.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_fonts.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_fonts.py)
 
 
 **pkg_glusterfs**
           Setup glusterfs.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_glusterfs.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_glusterfs.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_glusterfs.py)
 
 
 **pkg_intel_cpu**
           Install everything for intel CPU.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_cpu.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_cpu.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_cpu.py)
 
 
 **pkg_intel_gpu**
           Set up Intel GPU.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_gpu.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_gpu.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_gpu.py)
 
 
 **pkg_intel_kms**
           Set up Kernel Mode Setting for Intel GPU.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_kms.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_kms.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_intel_kms.py)
 
 
 **pkg_nginx** http=False https=True
           Setup nginx web server.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_nginx.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_nginx.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_nginx.py)
 
 
 **pkg_postgresql**
           Setup postgresql.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_postgresql.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_postgresql.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_postgresql.py)
 
 
 **pkg_quasselcore**
           Setup quasselcore.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_quasselcore.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_quasselcore.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_quasselcore.py)
 
 
 **pkg_systemd_homed** <PRIVATE_KEY_DATA> <PUBLIC_KEY_DATA>
