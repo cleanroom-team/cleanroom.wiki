@@ -414,13 +414,6 @@ _Please Note: This page is a work in progress_
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ssh_install_private_key.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/ssh_install_private_key.py)
 
-
-**sshd_install_knownhosts**
-          Install system wide knownhosts file.
-
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/sshd_install_knownhosts.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/sshd_install_knownhosts.py)
-
-
 **sshd_set_hostkeys** <HOSTKEY_DIR>)
           Install all the ssh_host_*_key files found in <HOSTKEY_DIR> for SSHD.
 
