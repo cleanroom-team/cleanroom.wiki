@@ -322,85 +322,85 @@ _Please Note: This page is a work in progress_
 **pkg_tmux**
           Setup tmux.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_tmux.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_tmux.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_tmux.py)
 
 
 **pkg_usbguard**
           Install usbguard
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_usbguard.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_usbguard.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_usbguard.py)
 
 
 **pkg_xorg**
           Set up Xorg.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_xorg.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_xorg.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/pkg_xorg.py)
 
 
 **register_container** <SYSTEM> description=<DESC> timeout=3m after=<SYSTEM>(,<SYSTEM>)* requires=<SYSTEM>(,<SYSTEM>)*enable=False
           Register a container with a system.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/register_container.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/register_container.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/register_container.py)
 
 
 **remove** <FILE_LIST> [force=True] [recursive=True] [outside=False]
           remove files within the system.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/remove.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/remove.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/remove.py)
 
 
 **run** <COMMAND> [<ARGS>] [inside=False] [shell=False] [returncode=0] [stdout=None] [stderr=None]
           Run a command inside/outside of the current system.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/run.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/run.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/run.py)
 
 
 **sed** <PATTERN> <FILE>
           Run sed on a file.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sed.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/sed.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/sed.py)
 
 
 **set** <KEY> <VALUE> [local=True]
           Set up a substitution.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set.py)
 
 
 **set_hostname** <STATIC> [pretty=<PRETTY>]
           Set the hostname of the system.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_hostname.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_hostname.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_hostname.py)
 
 
 **set_locales** <LOCALE> [<MORE_LOCALES>] [charmap=UTF-8]
           Set the system locales.
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_locales.py
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_locales.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_locales.py)
 
 
 **set_machine_id** <ID>
           Set the machine id of the system.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_machine_id.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_machine_id.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_machine_id.py)
 
 
 **set_root_device** <DEVICE>
           Set the device of the root partition.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_root_device.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_root_device.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_root_device.py)
 
 
 **set_timezone** <TIMEZONE>
           Set up the timezone for a system.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_timezone.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_timezone.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/set_timezone.py)
 
 
 **sign_efi_binary** <FILE> [key=<KEY>] [cert=<CERT>] [outside=False] [keep_unsigned=False]
           Sign <FILE> using <KEY> and <CERT>.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/sign_efi_binary.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/sign_efi_binary.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/sign_efi_binary.py)
 
 
 **ssh_allow_login** <USER> <PUBLIC_KEYFILE> options=<OPTIONS>
@@ -423,25 +423,25 @@ _Please Note: This page is a work in progress_
 **strip_development_files**
           Strip away development files.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_development_files.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_development_files.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_development_files.py)
 
 
 **strip_documentation**
           Strip away documentation files.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_documentation.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_documentation.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_documentation.py)
 
 
 **strip_license_files**
           Strip away license files.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_license_files.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_license_files.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/strip_license_files.py)
 
 
 **symlink** <SOURCE> <TARGET> [work_directory=BASE]
           Create a symlink.
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: /cleanroom-team/cleanroom/tree/master/cleanroom/commands/symlink.py
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Definition in: [/cleanroom-team/cleanroom/tree/master/cleanroom/commands/symlink.py](/cleanroom-team/cleanroom/tree/master/cleanroom/commands/symlink.py)
 
 
 **systemd_cleanup**
